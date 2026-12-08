@@ -7,11 +7,11 @@ Aplikacja webowa służąca do przeglądania przepisów dań wraz z ocenami uży
  - Wyszukiwanie przepisów poprzez podanie nazwy lub składników dania
 
 ## Technologie
--HTML5: Struktura aplikacji
--CSS3: Wygląd aplikacji
--JavaScript: Logika aplikacji webowej
--React: Dobry interface użytkownika
--MySQL: Przechowywanie przepisów i informacji
+- HTML5: Struktura aplikacji
+- CSS3: Wygląd aplikacji
+- JavaScript: Logika aplikacji webowej
+- React: Dobry interface użytkownika
+- MySQL: Przechowywanie przepisów i informacji
 
 ## Jak zainstalować
 1. wchodzisz do repozytorium
