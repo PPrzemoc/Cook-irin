@@ -27,3 +27,6 @@ Aplikacja webowa służąca do przeglądania przepisów dań wraz z ocenami uży
 - Kacper Sójka
 - Szymon Puławski
 - Konrad Piasta 
+
+## Licencja
+MIT license
