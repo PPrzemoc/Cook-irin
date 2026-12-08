@@ -23,7 +23,7 @@ Aplikacja webowa służąca do przeglądania przepisów dań wraz z ocenami uży
 3. Wybierz opcje w menu co chcesz zrobić
 
 ## Autorzy
-Przemysław Tomasz Pietroń @PPrzemoc
-Kacper Sójka @MrrSheepp
-Szymon Puławski @hush
-Konrad Piasta @Konradek200
+Przemysław Tomasz Pietroń
+Kacper Sójka
+Szymon Puławski
+Konrad Piasta 
