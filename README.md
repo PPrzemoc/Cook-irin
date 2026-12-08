@@ -25,5 +25,5 @@ Aplikacja webowa służąca do przeglądania przepisów dań wraz z ocenami uży
 ## Autorzy
 Przemysław Tomasz Pietroń @PPrzemoc
 Kacper Sójka @MrrSheepp
-Szymon Puławski @Hush
+Szymon Puławski @hush
 Konrad Piasta @Konradek200
